@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Estoque</title>
+  <link rel="stylesheet" href="../CSS/admin.css" />
+</head>
+<body>
+  <header role="banner">
+    <div class="logo-container">
+      <img src="../../imagens/icone.png" alt="Ícone Quiz" class="logo" />
+    </div>
+    <h1>Estoque</h1>
+  </header>
+
+  <main role="main">
+    <!-- Formulário de produtos -->
+<section class="painel importante">
+  <h2>Adicionar Produto</h2><br>
+  <form method="post">
+    <p>Nome:</p>
+    <input type="text" id="nome" maxlength="100" /><br>
+
+    <p>Descrição:</p>
+    <textarea id="descricao" maxlength="200" rows="4"></textarea><br>
+
+    <p>Preço:</p>
+    <input type="number" id="preco" step="0.01" /><br>
+
+    <p>Estoque:</p>
+    <input type="number" id="estoque" /><br>
+
+    <p>Categoria:</p>
+    <input type="text" id="categoria" maxlength="100" /><br>
+
+    <input type="submit" id="cadastrar" value="Salvar" />
+  </form>
+</section>
+
+<section class="painel2">
+  <h2>Produtos Disponíveis</h2>
+</section>
+<div id="productList"></div>
+
+<!-- Modal de Edição -->
+<dialog id="modal-editar">
+  <form method="dialog" id="form-editar">
+    <h2>Editar Produto</h2>
+    <input type="text" id="edit-nome" placeholder="Nome" /><br>
+    <textarea id="edit-descricao" rows="4" placeholder="Descrição"></textarea><br>
+    <input type="number" id="edit-preco" step="0.01" placeholder="Preço" /><br>
+    <input type="number" id="edit-estoque" placeholder="Estoque" /><br>
+    <input type="text" id="edit-categoria" placeholder="Categoria" /><br><br>
+
+    <button id="salvar-edicao" type="button">Salvar</button>
+    <button class="close-modal" type="button">Fechar</button>
+  </form>
+</dialog>
+
+  </main>
+
+  <script src="../JS/admin.js"></script>
+</body>
+</html>
